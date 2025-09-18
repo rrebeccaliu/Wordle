@@ -2,19 +2,8 @@
 -- 
 -- 
 -- Create Date: 05/31/2022 02:45:45 PM
--- Design Name: 
 -- Module Name: Check_Compare_Block - Behavioral
--- Project Name: 
--- Target Devices: 
--- Tool Versions: 
--- Description: 
--- 
--- Dependencies: 
--- 
--- Revision:
--- Revision 0.01 - File Created
--- Additional Comments:
--- 
+
 ----------------------------------------------------------------------------------
 
 
