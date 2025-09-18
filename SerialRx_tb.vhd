@@ -1,21 +1,7 @@
 --------------------------------------------------------------------------------
--- Course:	 		Engs 31 16S
---
 -- Create Date:   17:11:39 07/25/2009
--- Design Name:   
 -- Module Name:   SerialRx_tb.vhd
--- Project Name:  Lab5
--- Target Device:  
--- Tool versions:  
--- Description:   
--- 
 -- VHDL Test Bench Created by ISE for module: SerialRx
--- 
--- Dependencies:
--- 
--- Revision:
--- Revision 0.01 - File Created
--- Additional Comments:
 
 --------------------------------------------------------------------------------
 LIBRARY ieee;
