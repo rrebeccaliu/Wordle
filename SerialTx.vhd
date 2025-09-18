@@ -1,6 +1,5 @@
 ----------------------------------------------------------------------------------
--- Company: 			Engs 31 16S
--- 
+
 -- Create Date:    	    12:55:02 07/19/2008 
 -- Design Name: 		Lab 5
 -- Module Name:    	    SerialTx - Behavioral 
